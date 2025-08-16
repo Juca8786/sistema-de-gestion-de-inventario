@@ -1,7 +1,7 @@
 # ===============================
 # Sistema de Gestión de Inventarios
-# Autor: [Tu Nombre]
-# Fecha: [Coloca la fecha de entrega]
+# Autor: [Jose Luis Juca]
+# Fecha: [1608/2025]
 # Descripción:
 # Este programa implementa un sistema simple de gestión de inventarios
 # utilizando Programación Orientada a Objetos (POO) en Python.
